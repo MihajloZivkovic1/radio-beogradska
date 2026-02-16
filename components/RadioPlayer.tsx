@@ -8,8 +8,8 @@ import { RadioScheduler, Track } from '@/lib/scheduler';
 const musicTracks: Track[] = [
   {
     id: '1',
-    title: 'Learn to know yourself 1',
-    artist: 'THEOS',
+    title: 'I wanna be adored',
+    artist: 'Stone roses',
     url: '/music/muzika1.mp3',
     type: 'music'
   },
