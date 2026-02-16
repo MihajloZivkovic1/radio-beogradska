@@ -1,26 +1,133 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Page background */
+.radio-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #3b1d5a, #0b0614);
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Player card */
+.radio-player {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border-radius: 28px;
+  padding: 32px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+  color: #fff;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Header */
+.radio-header {
+  text-align: center;
+  margin-bottom: 32px;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.radio-header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.radio-header p {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* Now Playing */
+.now-playing {
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.now-playing .label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  opacity: 0.6;
+}
+
+.now-playing h2 {
+  font-size: 22px;
+  margin: 8px 0 4px;
+}
+
+.now-playing p {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.idle-text {
+  opacity: 0.6;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.control-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: #fff;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.control-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.control-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.1);
+}
+
+/* Play button */
+.play-btn {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: #fff;
+  color: #5b2fa6;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s;
+}
+
+.play-btn:hover {
+  transform: scale(1.12);
+}
+
+/* Volume */
+.volume {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.volume input[type="range"] {
+  flex: 1;
+  accent-color: #9f6bff;
+}
+
+.volume span {
+  font-size: 12px;
+  opacity: 0.7;
+  width: 36px;
+  text-align: right;
 }
