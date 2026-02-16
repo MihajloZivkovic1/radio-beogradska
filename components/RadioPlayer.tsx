@@ -10,7 +10,7 @@ const musicTracks: Track[] = [
     id: '1',
     title: 'Learn to know yourself 1',
     artist: 'THEOS',
-    url: '/music/muzika1.wav',
+    url: '/music/muzika1.mp3',
     type: 'music'
   },
   {
